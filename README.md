@@ -2,13 +2,7 @@
 
 An Excel dashboard analysing my food delivery orders from 2020 to 2026.
 
-## Dashboard
-
-![Dashboard](dashboard.png)
-
-## Features
-- Pivot tables by platform, year and cuisine
-- Pivot charts for amount paid
+# Daharts for amount paid
 - Slicers to filter by Platform, Year and Status
 
 ## Key Numbers (delivered orders only)
